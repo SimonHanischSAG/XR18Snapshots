@@ -20,7 +20,7 @@
 52,Impro
 47,I will dream of you (Tag),c4_a3
 57,Keine Lust mehr
-60,Laut sein
+60,Laut sein,d3,74
 36,Let it go,e3h3,135
 50,Look,a2e3,95
 53,Raggamuffin,f2,80
